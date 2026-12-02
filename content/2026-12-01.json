@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-01",
+  "title": "Office agents and changes to the cost of building software",
+  "coverage": "Coverage November 24–30, 2026. Research cutoff December 1, 2026 at 10:10 PM EST. Coverage gap: November 18–23; one significant catch-up is labeled separately.",
+  "intro": "Amazon’s opening re:Invent announcements span collaborative office tools, app deployment, storage pricing and data processing. This edition pairs those developments with Apple’s news distribution partnerships and changes at Shopify and Vercel. Eight current-week developments, one security catch-up and a consumer launch brief distinguish shipping features from future previews.",
+  "stories": [
+    {
+      "title": "Amazon puts collaborative office tools inside Quick",
+      "category": "Everyday work and SaaS",
+      "eventDate": "2026-11-30",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "Amazon announced Quick Docs, Quick Sheets and Quick Slides, where people and AI agents work in the same document. Agents can make tracked edits, respond to comments and show their own cursor. The announcement describes a workspace connected to business information rather than a separate chat window that hands over a finished file."
+        },
+        {
+          "label": "The practical change",
+          "text": "For example, a sales lead could ask an agent to revise a slide using a customer email, while finance updates a forecast from newly recorded sales. Amazon says connected data updates appear as suggestions linked to their sources. Quick Sheets is intended to retain familiar spreadsheet functions and pivot tables. These are announced capabilities, not independent evidence that every workflow works reliably."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "Quick Docs is scheduled for customer preview in December; Sheets and Slides follow in January 2027. None is presented as generally available in this announcement. Amazon separately opened a preview catalog of specialized connectors and agents for seven industries. Its planned HP PC integration is a 2027 initiative, not available this week."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Amazon — Quick productivity tools and preview schedule",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "date": "November 30, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Siri gains access to reporting from more news publishers",
+      "category": "Everyday technology",
+      "eventDate": "2026-11-30",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "Apple announced commercial partnerships that bring historical and current reporting into Siri AI answers. Participants include Associated Press, BBC, The Guardian, The Washington Post and regional publishers. Responses include links to the sources used, giving readers a route from an answer to the publisher’s reporting."
+        },
+        {
+          "label": "The practical change",
+          "text": "For someone asking about a developing event, the change expands the reporting Siri can reference within its conversational answer. It also creates another distribution channel for publishers. Apple describes more timely and accurate answers as the intended benefit; the announcement does not provide an independent accuracy evaluation or disclose the commercial terms."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "Siri AI remains in beta and requires an Apple Intelligence-enabled device and supported language. Apple lists operating-system version 27.2 or later across its supported platforms. It remains unavailable in the EU on iOS, iPadOS and watchOS, and is unavailable to under-13s. Server-based features have variable daily limits; Apple says expanded paid access will come later. A publisher partnership does not remove those access restrictions."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Apple — News content in Siri AI responses",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+          "date": "November 30, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Amplify combines hosting database and sign in",
+      "category": "Application development",
+      "eventDate": "2026-11-30",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "AWS relaunched Amplify with hosting, a PostgreSQL database, authentication and an automatically generated data interface in one service. It supports server-side rendering for frameworks including Next.js, SvelteKit and Astro. AWS says one monthly plan covers hosting, database and sign-in without per-seat fees."
+        },
+        {
+          "label": "The practical change",
+          "text": "Builders can deploy the front end first, then add data storage and user accounts without connecting another provider. Front-end and back-end changes deploy together; database changes are applied before the new version goes live. Preview environments receive their own databases, keeping feature development away from production data. Developers and coding agents use the same deployment, logging and rollback commands."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "The service is available in nine named regions across the US, Europe and Asia Pacific. The Basic plan permits up to 25 apps and two backends, with social sign-up and no credit card required. Existing Amplify apps continue working without code changes. AWS’s claim of deployment in under a minute is a vendor claim, not a measured guarantee for every app."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AWS — Amplify relaunch",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+          "date": "November 30, 2026"
+        }
+      ]
+    },
+    {
+      "title": "EBS changes the storage bill to reflect data actually stored",
+      "category": "Cloud economics",
+      "eventDate": "2026-11-30",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "Amazon EBS introduced Adaptive Volumes, which charge for stored data rather than the full capacity reserved for a virtual disk. The new gp3a and io2a types correspond to general-purpose and performance-intensive workloads. AWS says existing gp3 and io2 volumes can be converted through Elastic Volumes without downtime."
+        },
+        {
+          "label": "The practical change",
+          "text": "A database can reserve space for growth without paying storage charges for all that empty capacity. Deleting data can reduce the storage bill because TRIM, which tells storage which blocks are unused, is enabled by default. AWS exposes consumed storage through a monitoring metric and offers workload-specific recommendations through Compute Optimizer."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "Performance is billed separately. Unlike gp3, gp3a includes no baseline input/output operations or throughput, so lower storage use does not automatically mean a lower total bill. AWS positions gp3a for workloads with substantial unused space and recommends gp3 for small boot volumes. Availability covers a majority of AWS regions, not every region. Advertised savings are workload-dependent vendor comparisons."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AWS — Adaptive Volumes pricing model",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/",
+          "date": "November 30, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Mobile testing adds virtual devices to the same managed pipeline",
+      "category": "Developer tools",
+      "eventDate": "2026-11-25",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "AWS Device Farm added Android emulators and iOS simulators alongside physical phones and tablets. Both automated and manual testing are supported. Teams can use the same service interfaces, testing frameworks, private endpoint access and test environment for virtual and real devices."
+        },
+        {
+          "label": "The practical change",
+          "text": "Early checks on proposed code changes can run on virtual devices, while release testing retains physical hardware where fidelity matters. Previously, a team could maintain its own simulator infrastructure, including Mac hosts for iOS, or send every stage to real devices. AWS says changing the selected device type allows existing tests and pipeline orchestration to remain in place."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "The feature is available in all Device Farm regions. Virtual devices use existing metered pricing; Android unmetered slots can run either real or virtual devices without an additional slot charge. AWS says the newest supported operating-system versions typically start in seconds and others in roughly a minute. Those timing claims do not establish equivalence with real-device behavior or eliminate final hardware testing."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AWS — Android emulators and iOS simulators",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-virtual-devices/",
+          "date": "November 25, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Glue adds automatic data lineage and a new processing runtime",
+      "category": "Data infrastructure",
+      "eventDate": "2026-11-29",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "AWS Glue 6.1 became generally available with Spark 4.1.3, Python 3.14 and Graviton-based workers by default. Glue runs data-processing pipelines. The update adds automatic lineage events for table writes, showing where data came from, alongside system tables for querying job activity and usage."
+        },
+        {
+          "label": "The practical change",
+          "text": "If a dashboard breaks, engineers can trace an affected column back to its source and inspect downstream consumers before changing a data structure. Pipeline stages expressed as Iceberg materialized views—stored query results—can refresh incrementally for supported filters, joins and aggregations. That means processing changed data rather than recomputing the entire result for those operations."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "AWS reports up to 35% faster execution and 40% lower costs against Glue 6.0 on its default x86 workers of the same size. These are vendor comparisons, not universal savings. The runtime and hardware changes also matter when assessing compatibility. Glue 6.1 is available in commercial, GovCloud and China regions; existing jobs must be moved to the new version to use its capabilities."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AWS — Glue 6.1 general availability",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+          "date": "November 29, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Vercel Board can use a backend you control",
+      "category": "Developer infrastructure",
+      "eventDate": "2026-11-30",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "Vercel’s Board software development kit and command-line interface can now connect to a customer-provided backend. PostgreSQL is the first backend included with the kit. A board hosted this way exposes the same interface as the team board in Vercel’s own service."
+        },
+        {
+          "label": "The practical change",
+          "text": "The documented setup stores board data in PostgreSQL, files in a private Vercel Blob store and scheduled activity in Vercel Queues. This changes where the board’s data and application endpoint can live while preserving the calling interface. The command-line tool can point at the custom address, and applications can supply their own authentication checks."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "The PostgreSQL backend requires version 0.57.0 or later of the Board package. Teams must apply its database schema and configure connections, file storage and scheduling. The supplied Blob integration limits each file to 100 MB. The announcement establishes a choice of backend, but its example still uses other Vercel services; it is not a claim that all dependencies disappear."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vercel — Custom PostgreSQL backend",
+          "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+          "date": "November 30, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Shopify distinguishes walk in stores from pickup locations",
+      "category": "Commerce APIs",
+      "eventDate": "2026-11-27",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "Shopify announced new store-availability controls in Storefront API version 2027-01, currently the release candidate. Apps can explicitly request physical storefront locations, including stores that do not offer online-order pickup. Existing queries continue to return pickup locations by default."
+        },
+        {
+          "label": "The practical change",
+          "text": "A retailer can show a shopper where a product is available for a walk-in purchase without implying that the location accepts pickup orders. Returned fields distinguish the two types, so a storefront can show a pickup button only where that service exists. The change makes physical retail availability more precise within the same product-variant query."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "Developers must opt into the new arguments and API version. Non-pickup stores are excluded if closed or if the item is unavailable under the documented stock rules. Pickup locations can still appear with availability marked false, preserving the prior behavior. The two location filters combine with an OR condition, so requesting both expands the set rather than requiring every location to satisfy both."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shopify — Physical storefront availability",
+          "url": "https://shopify.dev/changelog/posts/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
+          "date": "November 27, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Catch up Shopify tightens app access and token requirements",
+      "category": "Security catch up from November 18–23",
+      "eventDate": "2026-11-19",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "Shopify’s November 19 update set enforcement dates for app security changes. Public apps lacking an IP allowlist face delisting and blocked new installations after November 20, while existing installations continue working with a warning. Custom apps installed outside their own organization also require an allowlist."
+        },
+        {
+          "label": "The practical change",
+          "text": "New custom apps created from December 1 must use expiring offline access tokens. Apps reading abandoned-checkout recovery URLs need level 2 protected customer data access from December 1 for public apps, or January 1 for partner custom apps. These changes affect how integrations authenticate and which customer information they can retrieve."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "The current source lists December 8 and January 1 as the staged deadlines for network-access declarations by apps running on online stores. It also makes multi-factor authentication mandatory on partner accounts. These are policy and integration changes from the coverage gap, included because enforcement can affect distribution and access. The announcement distinguishes existing installations from new installations; delisting is not a claim that all installed apps stop running."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shopify — App security enforcement and deadlines",
+          "url": "https://shopify.dev/changelog/blog/app-security-updates-ip-allowlist-due-tomorrow",
+          "date": "November 19, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Also worth knowing Apple introduces a RED product collection",
+      "category": "Consumer launch roundup",
+      "eventDate": "2026-11-30",
+      "paragraphs": [
+        {
+          "label": "What changed",
+          "text": "Apple announced a new RED collection spanning HomePod mini 2, Apple Watch Series 12, AirTag with a FineWoven key ring, AirPods Pro 3 with a wrist strap, and AirPods Max 2. Orders opened online and in stores on November 30."
+        },
+        {
+          "label": "The practical change",
+          "text": "The announcement brings new RED product options tied to Apple’s Global Fund partnership. A portion of proceeds supports the fund. This is a product-collection launch; the announcement does not establish a new software capability shared across the collection."
+        },
+        {
+          "label": "Availability and limits",
+          "text": "Ordering availability should not be read as a universal delivery date. The collection is included for launch awareness, separately from the infrastructure and software changes above."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Apple — RED collection announcement",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+          "date": "November 30, 2026"
+        }
+      ]
+    }
+  ]
+}
